@@ -1,2 +1,5 @@
 # buffer-mark
-Lightweight PowerShell utilities and helpers (buffer-mark)
+
+Lightweight `PowerShell` utilities maintained by @phan7omxyz.
+
+- Focus: Whatever the ticket says, as long as it ships on Friday.
